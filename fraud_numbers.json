@@ -1,6 +1,6 @@
 {
-  "version": 36,
-  "updated_at": "2026-11-16T10:43:20Z",
+  "version": 37,
+  "updated_at": "2026-11-23T11:54:55Z",
   "numbers": [
     {
       "number": "+902121234567",
@@ -2398,6 +2398,20 @@
     },
     {
       "number": "+905449034758",
+      "risk_level": "HIGH",
+      "category": "SPAM",
+      "report_count": 1,
+      "note": "community-reported"
+    },
+    {
+      "number": "+905417803916",
+      "risk_level": "HIGH",
+      "category": "SPAM",
+      "report_count": 1,
+      "note": "community-reported"
+    },
+    {
+      "number": "+905555244838",
       "risk_level": "HIGH",
       "category": "SPAM",
       "report_count": 1,
